@@ -1,0 +1,42 @@
+{
+  "required" : [ "AppointmentReason", "Customer_User_Id", "DoctorName", "HospitalName", "ScheduleDateTime" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "AppointmentReason" : {
+      "title" : "AppointmentReason",
+      "description" : "It store what appointment is for or what is the purpose of appointment.\n",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "Customer_User_Id" : {
+      "title" : "Customer_User_Id",
+      "description" : "Fetch the Id from message session variable : Custom_User_Id",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "DoctorName" : {
+      "title" : "DoctorName",
+      "description" : "Stores the doctor’s name in the required format. The name must begin with \"Dr.\" and use proper capitalization, where each word starts with a capital letter and the remaining letters are lowercase (for example: \"Dr. Mohan Prakash\").\n",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "HospitalName" : {
+      "title" : "HospitalName",
+      "description" : "Stores the hospital's name in the required format. The name uses proper capitalization, where each word starts with a capital letter and the remaining letters are lowercase (for example: \"Care Hospital\").\n",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "ScheduleDateTime" : {
+      "title" : "ScheduleDateTime",
+      "description" : "Stores the appointment schedule date and time.\n",
+      "lightning:type" : "lightning__dateTimeStringType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

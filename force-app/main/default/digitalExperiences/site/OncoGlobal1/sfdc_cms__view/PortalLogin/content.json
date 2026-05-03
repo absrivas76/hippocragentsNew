@@ -1,0 +1,67 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "PortalLogin",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"1c6abb02-6541-4e06-9166-c2bdfaf1dcc3\",\"columns\":[{\"UUID\":\"be90487d-3900-4331-8cbf-b148759d98ec\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : { },
+              "definition" : "c:oncoGlobalLoginPage",
+              "id" : "531ad8b6-1a2c-4596-a089-368aad4d8358",
+              "type" : "component"
+            } ],
+            "id" : "be90487d-3900-4331-8cbf-b148759d98ec",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "1c6abb02-6541-4e06-9166-c2bdfaf1dcc3",
+          "type" : "component"
+        } ],
+        "id" : "7f0a94de-c190-4a7b-a6f7-707613108f1d",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "pageTitle" : "PortalLogin",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "e1d76664-5cc9-471c-abc8-6405dd3038c9",
+          "type" : "component"
+        } ],
+        "id" : "31c156c4-d4bb-4064-a1d0-330193d0cf18",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "1715ebb5-ec97-4b07-b1f1-f442b822f857",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "Inner",
+    "viewType" : "custom-portal-login"
+  },
+  "urlName" : "portallogin"
+}

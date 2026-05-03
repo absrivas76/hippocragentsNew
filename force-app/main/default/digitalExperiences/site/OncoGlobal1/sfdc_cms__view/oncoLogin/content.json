@@ -1,0 +1,50 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "oncoLogin",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "headingText" : "Welcome to Onco Global Patient Portal",
+            "logoUrl" : "",
+            "showForgotPassword" : false,
+            "showRememberMe" : false,
+            "showSelfRegistration" : false,
+            "startUrl" : "/"
+          },
+          "definition" : "c:experienceCloudLogin",
+          "id" : "81fabfa4-2c95-4952-a9f5-bf6268b840a2",
+          "type" : "component"
+        } ],
+        "id" : "1e015fea-4b0b-47b1-a1b0-0cf5739cac62",
+        "name" : "content",
+        "title" : "content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "pageTitle" : "oncoLogin",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "7cb3b7b7-838c-42d4-b19c-2b9d994958f7",
+          "type" : "component"
+        } ],
+        "id" : "08ddea01-598b-4588-9af1-6ed966a02a87",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "embedded_service_iframe:frameLayout",
+      "id" : "9864fcb5-e1e0-48e6-95b3-5657d8d76bd1",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "Inner",
+    "viewType" : "custom-oncologin"
+  },
+  "urlName" : "oncologin"
+}

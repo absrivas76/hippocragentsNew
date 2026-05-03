@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "PortalLogin",
+  "contentBody" : {
+    "activeViewId" : "PortalLogin",
+    "configurationTags" : [ ],
+    "pageAccess" : "Public",
+    "routeType" : "custom-portal-login",
+    "urlPrefix" : "portalLogin"
+  },
+  "urlName" : "portallogin"
+}

@@ -1,0 +1,43 @@
+.risk-display {
+    text-align: center;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.risk-score {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.risk-level {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-top: 0.5rem;
+}
+
+.risk-high {
+    background-color: #fef5f5;
+    border-left: 4px solid #ea001e;
+}
+
+.risk-high .risk-score { 
+    color: #ea001e; 
+}
+
+.risk-medium {
+    background-color: #fef9f5;
+    border-left: 4px solid #fe9339;
+}
+
+.risk-medium .risk-score { 
+    color: #fe9339; 
+}
+
+.risk-low {
+    background-color: #f5fef8;
+    border-left: 4px solid #2e844a;
+}
+
+.risk-low .risk-score { 
+    color: #2e844a; 
+}

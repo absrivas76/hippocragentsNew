@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Neighborhood_Risk_Score__c</fullName>
+    <description>Calculated neighborhood risk score based on area factors (0-100, higher is better)</description>
+    <externalId>false</externalId>
+    <formula>(
+  IF(Median_Income__c &gt;= 75000, 25, 
+  IF(Median_Income__c &gt;= 50000, 15, 
+  IF(Median_Income__c &gt;= 30000, 10, 5))) +
+  IF(Poverty_Rate__c &lt;= 0.10, 25, 
+  IF(Poverty_Rate__c &lt;= 0.20, 15, 5)) +
+  IF(Food_Desert__c, 0, 25) +
+  IF(Air_Quality_Index__c &lt;= 50, 25,
+  IF(Air_Quality_Index__c &lt;= 100, 15, 5))
+) / 100 * 100</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Neighborhood Risk Score</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

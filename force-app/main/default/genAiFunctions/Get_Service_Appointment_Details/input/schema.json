@@ -1,0 +1,14 @@
+{
+  "required" : [ "ServiceAppointmentNumber" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "ServiceAppointmentNumber" : {
+      "title" : "ServiceAppointmentNumber",
+      "description" : "Service appointment number given by user.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

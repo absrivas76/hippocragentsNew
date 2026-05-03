@@ -1,0 +1,14 @@
+{
+  "required" : [ "SpecialityName" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "SpecialityName" : {
+      "title" : "SpecialityName",
+      "description" : "fetch speciality name",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

@@ -1,0 +1,14 @@
+{
+  "required" : [ "Current_User_Id" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "Current_User_Id" : {
+      "title" : "Current_User_Id",
+      "description" : "Don't ask from user, fetch it from messaging session variable Current_User_Id strictly You have to fetch it anyways, there is no option of skipping it. Dont miss this and dont hallucinate\n",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

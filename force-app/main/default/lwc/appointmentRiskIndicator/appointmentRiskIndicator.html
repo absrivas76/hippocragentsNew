@@ -1,0 +1,57 @@
+<template>
+    <lightning-card title="No-Show Risk Assessment" icon-name="custom:custom63">
+        <div slot="actions">
+            <lightning-badge label={dataSource} class="slds-m-right_small"></lightning-badge>
+        </div>
+        
+        <div class="slds-p-around_medium">
+            <!-- Error Message -->
+            <template if:true={hasError}>
+                <div class="slds-box slds-theme_error slds-m-bottom_medium">
+                    <p>{error}</p>
+                </div>
+            </template>
+
+            <!-- Risk Score Display -->
+            <div class={riskClass}>
+                <div class="risk-display">
+                    <div class="risk-score">{riskScore}</div>
+                    <div class="risk-level">{riskLevel}</div>
+                </div>
+            </div>
+
+            <!-- Risk Factors -->
+            <div class="slds-m-top_medium">
+                <div class="slds-text-title slds-m-bottom_x-small">Risk Factors:</div>
+                <ul class="slds-list_dotted">
+                    <li>Previous No-Shows: <strong>{previousNoShows}</strong></li>
+                    <li>Reminder Sent: <strong>{reminderSent}</strong></li>
+                </ul>
+            </div>
+
+            <!-- Data Cloud Metrics (only shown when available) -->
+            <template if:true={showDataCloudMetrics}>
+                <div class="slds-m-top_medium">
+                    <div class="slds-text-title slds-m-bottom_x-small">Patient History (from Data Cloud):</div>
+                    <ul class="slds-list_dotted">
+                        <li>Total Appointments: <strong>{totalAppointments}</strong></li>
+                        <li>Completed No-Shows: <strong>{completedNoShows}</strong></li>
+                        <li>Average Risk Score: <strong>{patientAvgRisk}</strong></li>
+                    </ul>
+                </div>
+            </template>
+
+            <!-- Recommended Actions -->
+            <template if:true={recommendations.length}>
+                <div class="slds-m-top_medium">
+                    <div class="slds-text-title slds-m-bottom_x-small">Recommended Actions:</div>
+                    <ul class="slds-list_dotted">
+                        <template for:each={recommendations} for:item="action">
+                            <li key={action}>{action}</li>
+                        </template>
+                    </ul>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

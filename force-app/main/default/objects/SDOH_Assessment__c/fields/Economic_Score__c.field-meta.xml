@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Economic_Score__c</fullName>
+    <description>Calculated economic stability score (0-100)</description>
+    <externalId>false</externalId>
+    <formula>(
+  CASE(TEXT(Employment_Status__c), 
+    &quot;Employed&quot;, 25, 
+    &quot;Retired&quot;, 20, 
+    &quot;Unemployed&quot;, 10, 
+    &quot;Disabled&quot;, 15, 0) +
+  CASE(TEXT(Income_Level__c), 
+    &quot;High&quot;, 25, 
+    &quot;Middle&quot;, 20, 
+    &quot;Low&quot;, 10, 
+    &quot;Below Poverty&quot;, 0, 0) +
+  CASE(TEXT(Food_Insecurity__c), 
+    &quot;None&quot;, 25, 
+    &quot;Mild&quot;, 15, 
+    &quot;Moderate&quot;, 10, 
+    &quot;Severe&quot;, 0, 0) +
+  CASE(TEXT(Housing_Instability__c), 
+    &quot;Stable&quot;, 25, 
+    &quot;At Risk&quot;, 10, 
+    &quot;Homeless&quot;, 0, 0)
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Economic Score</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

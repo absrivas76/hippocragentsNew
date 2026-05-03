@@ -1,0 +1,58 @@
+{
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "AssignedDoctor" : {
+      "title" : "AssignedDoctor",
+      "description" : "Show Assigned Doctors",
+      "maxItems" : 2000,
+      "items" : {
+        "lightning:type" : "lightning__textType"
+      },
+      "lightning:type" : "lightning__listType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : true,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    },
+    "SAList" : {
+      "title" : "SAList",
+      "description" : "Show corresponding Service appointment number",
+      "maxItems" : 2000,
+      "items" : {
+        "lightning:type" : "lightning__textType"
+      },
+      "lightning:type" : "lightning__listType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : true,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    },
+    "SASchedDT" : {
+      "title" : "SASchedDT",
+      "description" : "Display scheduled start date",
+      "maxItems" : 2000,
+      "items" : {
+        "lightning:type" : "lightning__dateTimeStringType"
+      },
+      "lightning:type" : "lightning__listType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : true,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    },
+    "SAStatusList" : {
+      "title" : "SAStatusList",
+      "description" : "show the status of corresponding service appointment",
+      "maxItems" : 2000,
+      "items" : {
+        "lightning:type" : "lightning__textType"
+      },
+      "lightning:type" : "lightning__listType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : true,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

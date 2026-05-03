@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Risk_Level__c</fullName>
+    <description>Risk categorization based on overall score</description>
+    <externalId>false</externalId>
+    <formula>IF(Overall_Risk_Score__c &gt;= 70, &quot;Low Risk&quot;,
+IF(Overall_Risk_Score__c &gt;= 40, &quot;Medium Risk&quot;,
+IF(Overall_Risk_Score__c &gt;= 20, &quot;High Risk&quot;, &quot;Critical&quot;)))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Risk Level</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPromptTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <activeVersionIdentifier>Ld7PbnL9JGh76sVzmOeoFqg2tjX7fKtWxTDNGSGYX3A=_1</activeVersionIdentifier>
+    <developerName>Get_Provider_Suggestion</developerName>
+    <masterLabel>Get Provider Suggestion</masterLabel>
+    <overridable>false</overridable>
+    <templateVersions>
+        <content>{!$Flow:Fetch_Providers.Prompt}
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>Speciality</apiName>
+            <definition>primitive://String</definition>
+            <referenceName>Input:Speciality</referenceName>
+            <required>true</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultGPT5Mini</primaryModel>
+        <status>Published</status>
+        <templateDataProviders>
+            <definition>flow://Fetch_Providers</definition>
+            <label>Fetch Providers</label>
+            <referenceName>Flow:Fetch_Providers</referenceName>
+        </templateDataProviders>
+        <versionIdentifier>Ld7PbnL9JGh76sVzmOeoFqg2tjX7fKtWxTDNGSGYX3A=_1</versionIdentifier>
+    </templateVersions>
+    <type>einstein_gpt__flex</type>
+    <visibility>Global</visibility>
+</GenAiPromptTemplate>
